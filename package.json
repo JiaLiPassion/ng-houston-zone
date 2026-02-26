@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "jasmine": "^3.5.0",
+    "jasmine": "^3.6.1",
     "zone.js": "^0.10.2"
   }
 }
